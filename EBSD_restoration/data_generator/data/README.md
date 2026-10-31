@@ -75,7 +75,7 @@ script searches recursively and keeps the same subfolders in its output.
 
 | Folder | Made by | Contents |
 |---|---|---|
-| `clean_data/` | download or DREAM.3D ([`clean_maps_generator/README.md`](../clean_maps_generator/README.md)) | Clean maps |
+| `clean_data/` | download ([`clean_maps_generator/README.md`](../clean_maps_generator/README.md)) | Clean maps |
 | `dvp_data/` | `noise_generator/add_dvp_noise.py` | Clean maps with DVP noise, one folder per halfwidth |
 | `patches/training`, `patches/validation` | `preprocess_data.py` | 128 * 128 patches with random misindexing and missing data |
 | `patches/<test set>` | `preprocess_test_data.py` | Whole 256 * 256 maps; the same missing pixels at every noise level |
