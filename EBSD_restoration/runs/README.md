@@ -3,7 +3,7 @@
 Trained model checkpoints. They are too large for GitHub (about 300 MB each), so they
 are hosted on Google Drive:
 
-**Download:** <link to Google Drive folder>
+**Download:** https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing
 
 After downloading, place the `final/` and `sweep/` folders inside this `runs/` folder:
 
