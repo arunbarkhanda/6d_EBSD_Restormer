@@ -101,13 +101,6 @@ All angles are Bunge Euler angles in **radians**, stored as `float32`.
 | `mis_frac`, `unindexed_frac`, `boundary_frac`, `num_squares`, `num_strips` | scalars | corruption levels used for this patch (for reference only) |
 
 **`alpha/**/*.npz`**: edge weights for the patch with the same name in `patches/`:
-
-| Key | Shape | Meaning |
-|---|---|---|
-| `alpha_right` | `(P, P-1)` | weight between each pixel and its right neighbor |
-| `alpha_down` | `(P-1, P)` | weight between each pixel and the one below |
-| `tau`, `d_c`, `d_v`, `eta` | scalars | values used to compute the weights |
-
 Weights are close to 1 inside grains and close to 0 across grain boundaries.
 
 ---
