@@ -33,7 +33,7 @@ or Use the commands below:
 pip install gdown
 
 # download the entire Drive folder into data_generator/data/clean_data/
-gdown --folder https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing -O data_generator/data/clean_data
+gdown --folder "https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing" -O data_generator/data/clean_data
 ```
 
 Then unzip the archives into the matching split folders:
