@@ -7,11 +7,12 @@ There are two ways to get them:
 
 - **Option A (recommended): download the synthetic maps used in the paper.**
 - Option B: generate new maps yourself with DREAM.3D.
+
 ---
 
 ## Option A: download the maps (recommended)
 
-Download the three zip files from **[Google Drive](<link to Google Drive clean_maps folder>)**:
+Download the three zip files from Google Drive link : https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing
 
 | File | Use |
 |---|---|
@@ -19,20 +20,22 @@ Download the three zip files from **[Google Drive](<link to Google Drive clean_m
 | `validation_data.zip` | validation during training |
 | `test_data.zip` | final testing |
 
-Unzip them into `data_generator/data/clean_data/`:
-
-```bash
-unzip training_data.zip   -d data_generator/data/clean_data/training
-unzip validation_data.zip -d data_generator/data/clean_data/validation
-unzip test_data.zip       -d data_generator/data/clean_data/testing
-```
-
 Or download them from the command line:
 
 ```bash
 pip install gdown
-gdown --folder <link to Google Drive clean_maps folder> -O data_generator/data/clean_data
+gdown --folder https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing -O data_generator/data/clean_data
 ```
+
+Unzip them into `data_generator/data/clean_data/`:
+
+```bash
+unzip data_generator/data/clean_data/training_data.zip   -d data_generator/data/clean_data/training
+unzip data_generator/data/clean_data/validation_data.zip -d data_generator/data/clean_data/validation
+unzip data_generator/data/clean_data/test_data.zip       -d data_generator/data/clean_data/testing
+```
+
+If you downloaded the zips in the browser, first move them into `data_generator/data/clean_data/`.
 
 Subfolders inside each split are fine; the data scripts search them recursively.
 Continue with step 4 of the main [README](../../README.md).
@@ -45,8 +48,7 @@ Continue with step 4 of the main [README](../../README.md).
 Each run builds a synthetic polycrystal (256 × 256 × 30 voxels, hexagonal symmetry),
 takes the middle slice (z = 15), exports it as CSV, and saves it as a `.npy` map.
 
-1. **Install [DREAM.3D](http://dream3d.bluequartz.net/Download/)** (version 6.5; the pipeline
-   was made with 6.5.171).
+1. **Install [DREAM.3D](http://dream3d.bluequartz.net/Download/)** .
 
 2. **Set the export path in the pipeline.** Open `clean 256by256.json` (in DREAM.3D or a text
    editor) and in the "Export ASCII Data" filter replace `/path/to/EBSD_restoration` with the
@@ -68,8 +70,6 @@ takes the middle slice (z = 15), exports it as CSV, and saves it as a `.npy` map
 
 To change the microstructure (grain size distribution, texture, crystal symmetry), edit the
 **StatsGenerator** filter of `clean 256by256.json` in the DREAM.3D app and save the pipeline.
-If you change to cubic symmetry, also pass `--symmetry cubic` to `compute_alpha.py`,
-`train.py` and `eval_test.py`.
 
 ---
 
@@ -77,6 +77,6 @@ If you change to cubic symmetry, also pass `--symmetry cubic` to `compute_alpha.
 
 | File | Description |
 |---|---|
-| `benchmark001.npy` … `benchmark010.npy` | 10 example clean maps |
+| `test0001.npy` … `test0010.npy` | 10 example clean maps |
 | `generate_synthetic_maps.py` | Runs DREAM.3D to generate new maps |
 | `clean 256by256.json` | DREAM.3D pipeline (microstructure statistics, size, export) |
