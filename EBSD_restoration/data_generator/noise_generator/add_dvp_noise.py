@@ -92,9 +92,13 @@ def _process_map(task):
             os.makedirs(os.path.dirname(out_path), exist_ok=True)
 
             rng = np.random.default_rng(_seed_for(base_seed, hw, rel))
-            noisy = add_dvp_noise(clean, rng, halfwidth_deg=hw)   # radians, no normalisation
-            np.save(out_path, noisy)
 
+            if hw == 0:
+                noisy = clean.copy()                              # dvp00: no noise
+            else:
+                noisy = add_dvp_noise(clean, rng, halfwidth_deg=hw)   # radians, no normalisation
+            np.save(out_path, noisy)
+ 
         return True, clean_path
     except Exception as e:                              # noqa: BLE001
         return False, f"ERROR {clean_path}: {e}"
