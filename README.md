@@ -12,6 +12,15 @@ We developed the 6D Restormer to restore Electron Backscatter Diffraction (EBSD)
 - **Misindexing:** pixels that have been assigned incorrect orientations.
 - **Missing data:** unindexed pixels, missing blocks, strips, and other missing regions.
 
+<p align="center">
+  <img src="display_images/synthetic_clean.png" width="32%" alt="Clean synthetic EBSD map">
+  <img src="display_images/synthetic_damaged.png" width="32%" alt="Damaged input map">
+  <img src="display_images/synthetic_restored.png" width="32%" alt="Map restored by the 6D Restormer">
+</p>
+<p align="center">
+  <em>Left: clean synthetic map. Middle: damaged input with 8° DVP orientation noise and a 20 × 20 missing block (white). Right: restored by the 6D Restormer. The black square marks the missing block. IPF-Z colouring.</em>
+</p>
+
 The model uses a continuous 6D rotation representation and a symmetry-aware loss function that accounts for crystallographically equivalent orientations.
 
 You can use this repository to restore your own EBSD maps using our trained model, experiment with synthetic maps, or train a new model.
