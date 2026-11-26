@@ -1,57 +1,52 @@
 # runs
 
-Trained model checkpoints. They are too large for GitHub (about 300 MB each), so they
-are hosted on Google Drive:
+Trained model checkpoint. It is too large for GitHub (about 300 MB), so it is hosted on
+Google Drive:
 
-**Download:** https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing
+**Download:** https://drive.google.com/drive/folders/1r_JYtP0t6yj_iQ1AkahEEOIzI9piG-c-?usp=sharing
 
-After downloading, place the `final/` and `sweep/` folders inside this `runs/` folder:
+After downloading, place the `final/` folder inside this `runs/` folder:
 
 ```
 runs/
-├── final/
-│   └── l1_0.10_l2_0.03125_bf16/      # final model used in the paper
-│       ├── best.pt
-│       ├── last.pt
-│       ├── metrics.json
-│       └── DONE
-└── sweep/                            # loss-ablation runs
-    ├── l1_0_l2_1/
-    ├── l1_0.00_l2_0.031250/
-    └── l1_0.10_l2_0.031250/
+└── final/
+    └── l1_0.10_l2_0.03125_bf16/      # final model used in the paper
+        ├── best.pt
+        ├── last.pt
+        ├── metrics.json
+        └── DONE
 ```
 
 To download from the command line instead:
 
 ```bash
 pip install gdown
-gdown --folder <link to Google Drive folder> -O runs
+gdown --folder https://drive.google.com/drive/folders/1r_JYtP0t6yj_iQ1AkahEEOIzI9piG-c-?usp=sharing -O runs
 ```
 
 ---
 
 ## Contents
 
-| Run | λ1 (TV) | λ2 (missing) | Epochs | Data | Best val E_all (°) | Val E_miss (°) |
-|---|---|---|---|---|---|---|
-| `final/l1_0.10_l2_0.03125_bf16` | 0.10 | 0.03125 | 100 | full | 1.737 | 3.946 |
-| `sweep/l1_0_l2_1` | 0 | 1 | 20 | 10 % | 2.772 | 5.097 |
-| `sweep/l1_0.00_l2_0.031250` | 0 | 0.03125 | 20 | 10 % | 2.224 | 4.614 |
-| `sweep/l1_0.10_l2_0.031250` | 0.10 | 0.03125 | 20 | 10 % | 2.137 | 4.494 |
+| Run | λ1 (TV) | λ2 (missing) | Epochs | Data |
+|---|---|---|---|---|
+| `final/l1_0.10_l2_0.03125_bf16` | 0.10 | 0.03125 | 100 | full |
 
-Values are the validation errors logged during training (`metrics.json`). All runs use
-seed 42, hexagonal symmetry and `dim = 48`. The final model was trained with
-`ebsd_restormer/train.py`; the sweep runs with `ebsd_restormer/train_lambda_sweep.py`.
+The run uses seed 42, hexagonal symmetry and `dim = 48`, and was trained with `ebsd_restormer/train.py`.
 
-Each run folder contains:
+The run folder contains:
 
-- `best.pt`: checkpoint with the lowest validation error. **Use this one.**
+- `best.pt`: checkpoint with the lowest validation loss. **Use this one.**
 - `last.pt`: checkpoint after the last epoch, used to resume training (`--resume`).
 - `metrics.json`: training settings and best validation metrics.
 - `DONE`: empty marker file written when training finished.
 
 Both `.pt` files contain the model weights, the optimizer state and the training
 arguments.
+
+The loss-ablation runs from the hyperparameter sweep are not provided as checkpoints.
+They can be retrained with `sweep_lambda.sh` (`ebsd_restormer/train_lambda_sweep.py`);
+their results are in `select_parameters/`.
 
 ---
 
@@ -64,10 +59,3 @@ python eval_test.py \
     --test_root data_generator/data/patches/test_missing_blocks \
     --ckpt      runs/final/l1_0.10_l2_0.03125_bf16/best.pt
 ```
-
-Rank the sweep runs:
-
-```bash
-python select_parameters/collect_sweep.py --root runs/sweep
-```
-
