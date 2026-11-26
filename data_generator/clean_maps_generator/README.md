@@ -51,7 +51,7 @@ takes the middle slice (z = 15), exports it as CSV, and saves it as a `.npy` map
 1. **Install [DREAM.3D](http://dream3d.bluequartz.net/Download/)** .
 
 2. **Set the export path in the pipeline.** Open `clean 256by256.json` (in DREAM.3D or a text
-   editor) and in the "Export ASCII Data" filter replace `/path/to/EBSD_restoration` with the
+   editor) and in the "Export ASCII Data" filter replace `/path/to/6d_EBSD_Restormer` with the
    full path of your copy of the repo, in both `OutputFilePath` and `OutputPath`. The file name
    must stay `clean 256by256 temp.csv`.
 
