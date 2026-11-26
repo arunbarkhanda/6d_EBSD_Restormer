@@ -12,21 +12,13 @@ Metrics (degrees, symmetry-reduced disorientation to the clean map), over all,
 observed and missing pixels, for the restored map and the noisy input:
     deg_*  mean per map, then mean +/- std over maps (each map weighted equally)
     E_*    pooled over all pixels of all maps (each pixel weighted equally)
-E_all equals deg_all for equal-size maps; E_miss gives more weight to maps
-with more missing pixels.
-
-Input modes:
-    default         <test_root>/dvpXX/**/*.npz with clean, noisy, mask
-                    (from data_generator/preprocess_test_data.py)
-    --clean_root    DVP-only .npy maps; the clean map is found at the same
-                    relative path under --clean_root. No missing pixels, so
-                    the *_miss metrics are reported as n/a.
 
 Examples:
     python eval_test.py --test_root data_generator/data/patches/test \
-        --ckpt runs/final/best.pt
+        --ckpt runs/final/l1_0.10_l2_0.03125_bf16/best.pt
     python eval_test.py --test_root data_generator/data/dvp_data/testing \
-        --clean_root data_generator/data/clean_data/testing --ckpt runs/final/best.pt
+        --clean_root data_generator/data/clean_data/testing \
+        --ckpt runs/final/l1_0.10_l2_0.03125_bf16/best.pt
 """
 
 import argparse, json, os, sys, time
@@ -297,6 +289,7 @@ def main():
             print("   ", f)
 
     out = a.out or os.path.join(os.path.dirname(os.path.abspath(a.ckpt)), "test_summary.json")
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     with open(out, "w") as fh:
         json.dump(summary, fh, indent=2)
     print(f"\n[info] wrote {out}")
