@@ -6,6 +6,7 @@
 # includes CUDA; on Apple silicon it uses MPS; otherwise it runs on the CPU.
 # For a different CUDA version, install PyTorch first following
 # https://pytorch.org/get-started/locally/ and then run the command above.
+# The paper's model was trained with PyTorch 2.8.0 and CUDA 12.9 on NVIDIA A100 GPUs (NCSA Delta).
 
 torch==2.8.0
 numpy==2.2.6
