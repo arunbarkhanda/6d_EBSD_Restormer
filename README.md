@@ -51,7 +51,7 @@ Python 3.10 or newer is required.
 
 You do not need a GPU to use the trained model. Restoration can be performed on a CPU on Linux, macOS, or Windows. However, we recommend using a GPU if you plan to train the model from scratch.
 
-We trained our model on the NCSA Delta cluster using CUDA 12.9. The Python environment used during training is provided in `requirements-delta.txt`.
+We trained our model on the NCSA Delta cluster using CUDA 12.9.
 
 **Note:** All commands in this README should be run from the root directory of the repository (`6d_EBSD_Restormer/`).
 
