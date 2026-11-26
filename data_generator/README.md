@@ -11,7 +11,7 @@ Maps are `(H, W, 3)` Bunge ZXZ Euler angles in radians, dtype
 `float32`. Missing pixels are stored as `(0, 0, 0)`. Mask convention is
 `1 = missing`, everywhere.
 
-Run every command below **from the repository root** (`EBSD_restoration/`).
+Run every command below **from the repository root** (`6d_EBSD_Restormer/`).
 
 ---
 
