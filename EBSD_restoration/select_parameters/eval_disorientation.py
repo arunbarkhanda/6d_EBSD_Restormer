@@ -16,8 +16,8 @@ The validation data path is read from the checkpoint, so run this on the machine
 that has that data.
 
 Examples (from the repo root):
-    python select_parameters/eval_misorientation.py runs/seedsweep/*
-    python select_parameters/eval_misorientation.py --ckpt last.pt runs/sweep/* --out results.csv
+    python select_hyperparameters/eval_disorientation.py runs/seedsweep/*
+    python select_hyperparameters/eval_disorientation.py --ckpt last.pt runs/sweep/* --out results.csv
 
 Writes a CSV (default: deg_obs_results.csv) and prints a table.
 """
