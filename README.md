@@ -67,7 +67,7 @@ Alternatively, you can download it directly from the terminal using `gdown`:
 
 ```bash
 pip install gdown
-gdown --folder "https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing" -O runs/final
+gdown --folder "https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing" -O runs
 ```
 
 The checkpoint used to obtain the results reported in the paper is:
