@@ -1,0 +1,14 @@
+# EBSD 6D-Restormer -- Python dependencies (Python 3.10 or newer)
+#
+#     pip install -r requirements.txt
+#
+# Works on Linux, macOS and Windows. On Linux the PyTorch wheel from PyPI
+# includes CUDA; on Apple silicon it uses MPS; otherwise it runs on the CPU.
+# For a different CUDA version, install PyTorch first following
+# https://pytorch.org/get-started/locally/ and then run the command above.
+
+torch==2.8.0
+numpy==2.2.6
+scipy==1.15.3
+einops==0.8.2
+tqdm==4.70.0
