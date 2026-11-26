@@ -42,8 +42,8 @@ You can use this repository to restore your own EBSD maps using our trained mode
 First, clone this repository and install the required Python packages:
 
 ```bash
-git clone https://github.com/<your-username>/EBSD_restoration.git
-cd EBSD_restoration
+git clone https://github.com/arunbarkhanda/6d_EBSD_Restormer.git
+cd 6d_EBSD_Restormer
 pip install -r requirements.txt
 ```
 
@@ -53,7 +53,7 @@ You do not need a GPU to use the trained model. Restoration can be performed on 
 
 We trained our model on the NCSA Delta cluster using CUDA 12.9. The Python environment used during training is provided in `requirements-delta.txt`.
 
-**Note:** All commands in this README should be run from the root directory of the repository (`EBSD_restoration/`).
+**Note:** All commands in this README should be run from the root directory of the repository (`6d_EBSD_Restormer/`).
 
 ---
 
@@ -343,7 +343,7 @@ If you run `final_train_bf16.sh` from scratch, all 100 epochs will be trained us
 The repository is organized as follows:
 
 ```text
-EBSD_restoration/
+6d_EBSD_Restormer/
 ├── ebsd_restormer/
 │   ├── restormer_arch.py       # 6D Restormer architecture
 │   ├── losses.py               # Symmetry-aware three-term loss
