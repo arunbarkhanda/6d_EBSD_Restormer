@@ -3,7 +3,7 @@
 Trained model checkpoint. It is too large for GitHub (about 300 MB), so it is hosted on
 Google Drive:
 
-**Download:** https://drive.google.com/drive/folders/1r_JYtP0t6yj_iQ1AkahEEOIzI9piG-c-?usp=sharing
+**Download:** https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing
 
 After downloading, place the `final/` folder inside this `runs/` folder:
 
@@ -21,7 +21,7 @@ To download from the command line instead:
 
 ```bash
 pip install gdown
-gdown --folder "https://drive.google.com/drive/folders/1r_JYtP0t6yj_iQ1AkahEEOIzI9piG-c-?usp=sharing" -O runs/final
+gdown --folder "https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing" -O runs/final
 ```
 
 ---
