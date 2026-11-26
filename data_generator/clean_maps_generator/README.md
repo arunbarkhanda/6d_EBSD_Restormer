@@ -24,7 +24,7 @@ Or download them from the command line:
 
 ```bash
 pip install gdown
-gdown --folder https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing -O data_generator/data/clean_data
+gdown --folder "https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing" -O data_generator/data/clean_data
 ```
 
 Unzip them into `data_generator/data/clean_data/`:
