@@ -4,8 +4,8 @@ Rank sweep runs by their best validation deg_all (read from each run's metrics.j
 Lower is better; the top row is the best (lambda1, lambda2).
 
 Examples (from the repo root):
-    python select_parameters/collect_sweep.py                        # runs/sweep
-    python select_parameters/collect_sweep.py --root runs/seedsweep  # seed sweep
+    python select_hyperparameters/collect_sweep.py                        # runs/sweep
+    python select_hyperparameters/collect_sweep.py --root runs/seedsweep  # seed sweep
 """
 import argparse
 import glob
