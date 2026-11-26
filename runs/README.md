@@ -46,7 +46,7 @@ arguments.
 
 The loss-ablation runs from the hyperparameter sweep are not provided as checkpoints.
 They can be retrained with `sweep_lambda.sh` (`ebsd_restormer/train_lambda_sweep.py`);
-their results are in `select_parameters/`.
+their results are in `select_hyperparameters/`.
 
 ---
 
