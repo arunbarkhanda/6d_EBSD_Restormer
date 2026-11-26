@@ -27,7 +27,12 @@ def gen_data(datadir: str, num_files: int, pipeline: str,
            print('Skipping existing file {}'.format(i))
            continue
 
-        subprocess.run([path_to_dream3d+'PipelineRunner', '-p', pipeline], startupinfo=startupinfo)
+        # Remove any old export so a failed DREAM.3D run cannot reuse it.
+        if os.path.exists(output_file):
+            os.remove(output_file)
+        r = subprocess.run([path_to_dream3d+'PipelineRunner', '-p', pipeline], startupinfo=startupinfo)
+        if r.returncode != 0 or not os.path.exists(output_file):
+            raise RuntimeError('DREAM.3D failed for map {}'.format(i))
         if as_numpy:
             im = np.genfromtxt(output_file, skip_header=1, delimiter=',', usecols=(1,2,3))
             imshape = int(np.sqrt(len(im)))
