@@ -21,7 +21,7 @@ To download from the command line instead:
 
 ```bash
 pip install gdown
-gdown --folder "https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing" -O runs/final
+gdown --folder "https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing" -O runs
 ```
 
 ---
