@@ -59,7 +59,7 @@ We trained our model on the NCSA Delta cluster using CUDA 12.9.
 
 ## 2. Download the trained model
 
-The trained model (approximately 300 MB) is available on [Google Drive](https://drive.google.com/drive/folders/1r_JYtP0t6yj_iQ1AkahEEOIzI9piG-c-?usp=sharing).
+The trained model (approximately 300 MB) is available on [Google Drive](https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing).
 
 Download the `final/` folder and place it inside the `runs/` directory.
 
@@ -67,7 +67,7 @@ Alternatively, you can download it directly from the terminal using `gdown`:
 
 ```bash
 pip install gdown
-gdown --folder "https://drive.google.com/drive/folders/1r_JYtP0t6yj_iQ1AkahEEOIzI9piG-c-?usp=sharing" -O runs/final
+gdown --folder "https://drive.google.com/drive/folders/1niMzP3rwMesRqFJRyeH6mnzvKwdW_sxB?usp=sharing" -O runs/final
 ```
 
 The checkpoint used to obtain the results reported in the paper is:
