@@ -2,7 +2,9 @@
 
 This repository contains the code, trained model, and instructions for reproducing the results presented in our paper:
 
-**<paper title>**  
+**<Joint Denoising and Inpainting of Electron
+Backscatter Diffraction Orientation Maps with a
+Symmetry-Aware Loss>**  
 <authors>  
 <journal, year>
 
