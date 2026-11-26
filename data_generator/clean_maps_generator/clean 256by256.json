@@ -423,8 +423,8 @@
         "Filter_Name": "WriteASCIIData",
         "Filter_Uuid": "{5fbf9204-2c6c-597b-856a-f4612adbac38}",
         "MaxValPerLine": -1,
-        "OutputFilePath": "/path/to/EBSD_restoration/data_generator/clean_maps_generator/clean 256by256 temp.csv",
-        "OutputPath": "/path/to/EBSD_restoration/data_generator/clean_maps_generator",
+        "OutputFilePath": "/path/to/6d_EBSD_Restormer/data_generator/clean_maps_generator/clean 256by256 temp.csv",
+        "OutputPath": "/path/to/6d_EBSD_Restormer/data_generator/clean_maps_generator",
         "OutputStyle": 1,
         "SelectedDataArrayPaths": [
             {
