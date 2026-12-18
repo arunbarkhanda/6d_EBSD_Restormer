@@ -41,7 +41,7 @@ unzip data_generator/data/clean_data/test_data.zip       -d data_generator/data/
 If you downloaded the zips in the browser, first move them into `data_generator/data/clean_data/`.
 
 Subfolders inside each split are fine; the data scripts search them recursively.
-Continue with step 4 of the main [README](../../README.md).
+Continue with Section 5, Step 1, of the main [README](../../README.md#5-train-your-own-model).
 
 ---
 
