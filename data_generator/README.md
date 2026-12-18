@@ -54,7 +54,7 @@ Generating new maps requires [DREAM.3D](http://dream3d.bluequartz.net/Download/)
 procedure (installing DREAM.3D, editing the paths in `generate_synthetic_maps.py`,
 choosing output names, and changing the microstructure statistics).
 
-Ten example maps (`benchmark001.npy … benchmark010.npy`, 256×256×3) ship in the
+Ten example maps (`test0001.npy … test0010.npy`, 256×256×3) ship in the
 repo under `data_generator/clean_maps_generator/`.
 
 ---
