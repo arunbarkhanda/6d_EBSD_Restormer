@@ -90,7 +90,7 @@ script searches recursively and keeps the same subfolders in its output.
 | `patches/<test set>` | `preprocess_test_data.py` | Whole 256 * 256 maps; the same missing pixels at every noise level |
 | `alpha/` | `compute_alpha.py` | Edge weights for each patch in `patches/` |
 
-The commands are in step 4 of the main [README](../../README.md).
+The commands are in Section 5 of the main [README](../../README.md#5-train-your-own-model).
 
 ---
 
