@@ -130,5 +130,5 @@ Each corruption level is drawn per patch from a `[MIN, MAX]` range (a range of
 Each output `.npz` holds `clean (P,P,3)` and `noisy (P,P,3)` (both Euler) plus
 `mask (P,P)` (`1 = missing`). The resulting `data_generator/data/patches/training` folder is
 passed to training via `--train_data`, and `data_generator/data/patches/validation` via `--val_data`;
-see the repo root `README.md` for step 4.
+see the repo root `README.md` for Section 5, Step 4.
 
