@@ -5,7 +5,7 @@ fill it. Only this README is on GitHub; the data itself is not.
 
 The data is built in four steps, each writing one subfolder:
 
-1. **`clean_data/`**: download the synthetic clean maps from Zenodo(https://doi.org/10.5281/zenodo.24772130)
+1. **`clean_data/`**: download the synthetic clean maps from Zenodo (https://doi.org/10.5281/zenodo.24772130)
    (see [`clean_maps_generator/README.md`](../clean_maps_generator/README.md)), or generate
    your own with DREAM.3D. These are the ground truth.
 2. **`dvp_data/`**: add DVP orientation noise to every clean map, at several noise levels
