@@ -12,7 +12,7 @@ There are two ways to get them:
 
 ## Option A: download the maps (recommended)
 
-Download the three zip files from Google Drive link : https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing
+Download the three zip files from Zenodo : https://doi.org/10.5281/zenodo.24772130
 
 | File | Use |
 |---|---|
@@ -23,8 +23,11 @@ Download the three zip files from Google Drive link : https://drive.google.com/d
 Or download them from the command line:
 
 ```bash
-pip install gdown
-gdown --folder "https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing" -O data_generator/data/clean_data
+mkdir -p data_generator/data/clean_data
+for f in training_data.zip validation_data.zip test_data.zip; do
+  curl -L -o data_generator/data/clean_data/$f \
+    "https://zenodo.org/records/24772130/files/$f?download=1"
+done
 ```
 
 Unzip them into `data_generator/data/clean_data/`:
