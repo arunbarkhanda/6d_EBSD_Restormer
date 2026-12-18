@@ -25,15 +25,16 @@ the pre-generated set or make your own with DREAM.3D.
 If you just want to run the pipeline, download the pre-generated clean hexagonal
 maps instead of installing DREAM.3D.
 
-**Download Link:** https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing
+**Download Link:** https://doi.org/10.5281/zenodo.24772130
 
 or Use the commands below:
 
 ```bash
-pip install gdown
-
-# download the entire Drive folder into data_generator/data/clean_data/
-gdown --folder "https://drive.google.com/drive/folders/1NzL_b9_CkXRQ0NPT7uGsqw4-hmKVP_GF?usp=sharing" -O data_generator/data/clean_data
+mkdir -p data_generator/data/clean_data
+for f in training_data.zip validation_data.zip test_data.zip; do
+  curl -L -o data_generator/data/clean_data/$f \
+    "https://zenodo.org/records/24772130/files/$f?download=1"
+done
 ```
 
 Then unzip the archives into the matching split folders:
