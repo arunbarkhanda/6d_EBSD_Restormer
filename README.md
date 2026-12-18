@@ -372,6 +372,10 @@ If you use our code, trained model, or synthetic dataset in your research, pleas
 <BibTeX of the paper>
 ```
 
+If you use the synthetic EBSD dataset, please also cite:
+
+Barkhanda, A., & Athavale, P. (2026). Synthetic EBSD Orientation Maps for Joint Denoising and Inpainting (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24772130
+
 ---
 
 ## License
